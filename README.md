@@ -33,4 +33,6 @@ Here are some ideas to get you started:
 -->
 ## 🏆 Certifications:
 <img width="600" alt="Certificate" src="https://github.com/user-attachments/assets/c8dbaeca-0773-4a2e-b8fe-5b24e46c9cf2" />
+## 🏆 Certifications:
+<img width="600" alt="Setting a Foundation for Successful Test Automation Certificate" src="https://github.com" />
 
