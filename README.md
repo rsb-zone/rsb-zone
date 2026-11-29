@@ -32,6 +32,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## 🏆 Certifications:
-<img width="350" alt="Certificate" src="https://github.com/user-attachments/assets/c8dbaeca-0773-4a2e-b8fe-5b24e46c9cf2" />
+<img width="500" alt="Certificate" src="https://github.com/user-attachments/assets/c8dbaeca-0773-4a2e-b8fe-5b24e46c9cf2" />
 
 <img width="500" height="350" alt="DOC-20261130-WA0000" src="https://github.com/user-attachments/assets/504a113f-b97c-40ac-b5bd-ce0f82de5f01" />
