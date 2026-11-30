@@ -6,7 +6,7 @@
 </div>
 
 <p align="center">
-  <img src="./nodi.png" width="240" alt="Rezuana Sultana Nodi - Ninja Coder" />
+  <img src="./Nodi.png" width="240" alt="Rezuana Sultana Nodi - Ninja Coder" />
 </p>
 
 <br/>
