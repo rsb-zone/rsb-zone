@@ -1,7 +1,7 @@
-<<div align="center">
+<div align="center">
   <h2>
     Hi, I'm <span style="color:#ff6b00;">Rezuana Sultana Nodi</span> 
-    <img src="./profile-card.svg" width="100%" />
+    <img src="https://githubusercontent.com" width="28" />
   </h2>
   <p><b>Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡</b></p>
 </div>
@@ -11,6 +11,7 @@
 </p>
 
 <br/>
+
 
 # 💫 About Me:
 👩‍💻 I’m a student taking my first steps into Web & App Development, Python, and AI<br>🔭 I’m currently working on beginner-friendly web apps, simple mobile apps, and small Python scripts<br>👯 I’m looking to collaborate on beginner-level open-source projects and study groups<br>🤝 I’m looking for help with writing cleaner code, debugging, and understanding Git & GitHub<br>🌱 I’m currently learning Python fundamentals, frontend web development, and AI basics<br>💬 Ask me about what I'm currently learning or let's learn together!<br>⚡ Fun fact: I get super excited every time my code runs without errors on the first try!<br>
