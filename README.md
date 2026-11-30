@@ -1,13 +1,9 @@
-<p align="center">
-  <img src="./profile-card.svg" alt="Rezuana Sultana Nodi Profile Card" width="100%" />
-</p>
+<div align="center">
+  <img src="https://demolab.com!" alt="Typing SVG" />
+</div>
 
 <p align="center">
-  <img src="https://tenor.com" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://tenor.com" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://tenor.com" width="55" />
+  <img src="./nodi.jpg" width="240" alt="Rezuana Sultana Nodi - Ninja Coder" />
 </p>
 
 <br/>
