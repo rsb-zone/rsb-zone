@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://demolab.com!" alt="Typing SVG" />
+  <img src="https://demolab.com!" alt="Hi, I'm Rezuana Sultana Nodi 
+Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡" />
 </div>
 
 <p align="center">
