@@ -1,13 +1,13 @@
-<div align="center">
-  <h1>Hi, I'm Rezuana Sultana Nodi 👋</h1>
-  <p><b>Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡</b></p>
-</div>
+<p align="center">
+  <img src="https://vercel.app" width="100%" />
+</p>
 
 <p align="center">
   <img src="./nodi.jpg" width="240" alt="Rezuana Sultana Nodi - Ninja Coder" />
 </p>
 
 <br/>
+
 
 # 💫 About Me:
 👩‍💻 I’m a student taking my first steps into Web & App Development, Python, and AI<br>🔭 I’m currently working on beginner-friendly web apps, simple mobile apps, and small Python scripts<br>👯 I’m looking to collaborate on beginner-level open-source projects and study groups<br>🤝 I’m looking for help with writing cleaner code, debugging, and understanding Git & GitHub<br>🌱 I’m currently learning Python fundamentals, frontend web development, and AI basics<br>💬 Ask me about what I'm currently learning or let's learn together!<br>⚡ Fun fact: I get super excited every time my code runs without errors on the first try!<br>
