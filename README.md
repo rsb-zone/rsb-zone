@@ -1,9 +1,5 @@
-<div align="center">
-  <h2>
-    Hi, I'm <span style="color:#ff6b00;">Rezuana Sultana Nodi</span> 
-    <img src="https://githubusercontent.com" width="28" />
-  </h2>
-  <p><b>Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡</b></p>
+<<div align="center">
+  <img src="https://demolab.com!" alt="Typing SVG" />
 </div>
 
 <p align="center">
