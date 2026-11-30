@@ -1,7 +1,7 @@
 <<div align="center">
   <h2>
     Hi, I'm <span style="color:#ff6b00;">Rezuana Sultana Nodi</span> 
-    <img src="https://githubusercontent.com" width="28" />
+    <img src="./profile-card.svg" width="100%" />
   </h2>
   <p><b>Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡</b></p>
 </div>
