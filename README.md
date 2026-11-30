@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://demolab.com!" alt="Hi, I'm Rezuana Sultana Nodi 
-Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡" />
+  <h1>Hi, I'm Rezuana Sultana Nodi 👋</h1>
+  <p><b>Web Developer • Data & IT Enthusiast • Cybersecurity Learner | Believe it! ⚡</b></p>
 </div>
 
 <p align="center">
