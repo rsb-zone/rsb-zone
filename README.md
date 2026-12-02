@@ -45,10 +45,30 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## 🏆 Certifications:
-<img width="500" height="350" alt="DOC-20261130-WA0000" src="https://github.com/user-attachments/assets/504a113f-b97c-40ac-b5bd-ce0f82de5f01" />
-<img width="500" alt="Certificate" src="https://github.com/user-attachments/assets/c8dbaeca-0773-4a2e-b8fe-5b24e46c9cf2" />
 
-<img width="500" height="350" alt="HP LIFE Social Media Marketing" src="./Social Media Marketing(1).jpg" />
-<img width="500" height="350" alt="HP LIFE Social Media Marketing" src="./Aws.jpg" />
-
-
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com" alt="Mastercard Cybersecurity" width="100%" />
+      <br />
+      <b>Mastercard Cybersecurity Job Simulation</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com" alt="Test Automation Foundation" width="100%" />
+      <br />
+      <b>Setting a Foundation for Successful Test Automation</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./Social Media Marketing(1).jpg" alt="HP LIFE Social Media Marketing" width="100%" />
+      <br />
+      <b>HP LIFE Social Media Marketing</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="./Aws.jpg" alt="AWS Prompt Engineering" width="100%" />
+      <br />
+      <b>AWS Foundations of Prompt Engineering</b>
+    </td>
+  </tr>
+</table>
