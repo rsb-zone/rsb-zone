@@ -54,7 +54,7 @@ Here are some ideas to get you started:
       <img width="400" height="280" alt="DOC-20261130-WA0000" src="./DOC-20261130-WA0000.jpg" />
     </td>
     <td align="center">
-      <img width="400" height="280" alt="Certificate" src="https://github.com" />
+      <img width="400" height="280" alt="Certificate" src="./certificates_TAU-52dcafe7.png" />
     </td>
   </tr>
   <tr>
