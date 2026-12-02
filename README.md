@@ -49,12 +49,12 @@ Here are some ideas to get you started:
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com" alt="Mastercard Cybersecurity" width="100%" />
+      <img src="./mastercard.jpg" alt="Mastercard Cybersecurity" width="100%" />
       <br />
       <b>Mastercard Cybersecurity Job Simulation</b>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com" alt="Test Automation Foundation" width="100%" />
+      <img src="./automation.jpg" alt="Test Automation Foundation" width="100%" />
       <br />
       <b>Setting a Foundation for Successful Test Automation</b>
     </td>
