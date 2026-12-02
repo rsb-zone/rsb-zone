@@ -45,9 +45,25 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## 🏆 Certifications:
-<img width="500" height="350" alt="DOC-20261130-WA0000" src="./DOC-20261130-WA0000.jpg" />
-<img width="500" alt="Certificate" src="https://github.com/user-attachments/assets/c8dbaeca-0773-4a2e-b8fe-5b24e46c9cf2" />
 
-<img width="500" height="350" alt="HP LIFE Social Media Marketing" src="./Social Media Marketing(1).jpg" />
-<img width="500" height="350" alt="HP LIFE Social Media Marketing" src="./Aws.jpg" />
+## 🏆 Certifications:
+
+<table>
+  <tr>
+    <td align="center">
+      <img width="400" height="280" alt="DOC-20261130-WA0000" src="./DOC-20261130-WA0000.jpg" />
+    </td>
+    <td align="center">
+      <img width="400" height="280" alt="Certificate" src="https://github.com" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="400" height="280" alt="HP LIFE Social Media Marketing" src="./Social Media Marketing(1).jpg" />
+    </td>
+    <td align="center">
+      <img width="400" height="280" alt="HP LIFE Social Media Marketing" src="./Aws.jpg" />
+    </td>
+  </tr>
+</table>
+
