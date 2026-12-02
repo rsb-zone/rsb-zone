@@ -54,7 +54,7 @@ Here are some ideas to get you started:
       <b>Mastercard Cybersecurity Job Simulation</b>
     </td>
     <td align="center" width="50%">
-      <img src="./automation.jpg" alt="Test Automation Foundation" width="100%" />
+      <img src="./automation.jpg" alt="certificates_TAU-52dcafe7.jpg" width="100%" />
       <br />
       <b>Setting a Foundation for Successful Test Automation</b>
     </td>
