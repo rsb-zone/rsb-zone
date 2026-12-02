@@ -49,5 +49,6 @@ Here are some ideas to get you started:
 <img width="500" alt="Certificate" src="https://github.com/user-attachments/assets/c8dbaeca-0773-4a2e-b8fe-5b24e46c9cf2" />
 
 <img width="500" height="350" alt="HP LIFE Social Media Marketing" src="./Social Media Marketing(1).jpg" />
+<img width="500" height="350" alt="HP LIFE Social Media Marketing" src="./Aws.jpg" />
 
 
